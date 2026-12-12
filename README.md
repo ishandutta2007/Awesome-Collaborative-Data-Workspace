@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Foundry Workspace](https://palantir.com)**  
-
-  Enterprise operational data workspace uniting ontology-driven data modeling, visual Code Workbooks, no-code Contour analytics, and collaborative operational apps.
-
-
-
-- **[Databricks Workspace](https://databricks.com)**  
-
-  Unified data and AI collaborative workspace integrating multi-language notebooks, SQL Warehouses, Unity Catalog governance, and AI/BI dashboards.
-
-
-
-- **[Snowflake Snowsight](https://snowflake.com)**  
-
-  Unified cloud SQL and Python worksheet interface for Snowflake featuring shared folders, live query charts, Streamlit in Snowflake apps, and role-based governance.
-
-
-
-- **[Hex](https://hex.tech)**  
-
-  Modern collaborative data workspace combining chained SQL and Python cells, reactive DAG execution, AI assistance, and interactive published data apps.
-
-
-
-- **[Deepnote](https://deepnote.com)**  
-
-  Cloud-native collaborative data notebook and analytics workspace offering real-time multiplayer editing, native SQL blocks, and instant dashboard publishing.
-
-
-
-- **[Dataiku](https://dataiku.com)**  
-
-  Collaborative enterprise AI and analytics workspace connecting visual data preparation pipelines, Python/R/SQL coding notebooks, and governed deployment.
-
-
-
-- **[Domino Data Lab](https://domino.ai)**  
-
-  Enterprise AI and data science workspace platform providing centralized compute orchestration, reproducible environments, and collaborative project hubs.
-
-
-
-- **[Notion](https://notion.so)**  
-
-  All-in-one connected workspace for data documentation, wikis, relational databases, runbooks, and AI-assisted team knowledge management.
-
-
-
-- **[Linear](https://linear.app)**  
-
-  High-velocity issue tracking, roadmap planning, and sprint management workspace engineered for modern software and data engineering teams.
-
-
-
-- **[Figma](https://figma.com)**  
-
-  Real-time multiplayer design, prototyping, and visual whiteboarding (FigJam) workspace used for dashboard wireframing and system mapping.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Palantir Foundry Workspace](https://palantir.com)** | Enterprise operational data workspace uniting ontology-driven data modeling, visual Code Workbooks, no-code Contour analytics, and collaborative operational apps. | Enterprise contracts typically start in the hundreds of thousands of dollars annually (custom quote) | **Free Developer Tier (Forever):** $0/month fixed-capacity sandbox with capped compute, storage, and dataset/object limits; non-production use only |
+| **[Databricks Workspace](https://databricks.com)** | Unified data and AI collaborative workspace integrating multi-language notebooks, SQL Warehouses, Unity Catalog governance, and AI/BI dashboards. | From **$0.10–$0.15/DBU** (Jobs/Data Engineering), **$0.22/DBU** (Classic SQL), **$0.35–$0.75+/DBU** (Serverless) + cloud VM costs | **Free Edition (Forever):** Serverless-only workspace with strict daily/monthly fair-usage compute quotas; **Free Trial:** 14 days with **$400** in platform credits (cloud VM costs apply) |
+| **[Snowflake Snowsight](https://snowflake.com)** | Unified cloud SQL and Python worksheet interface for Snowflake featuring shared folders, live query charts, Streamlit in Snowflake apps, and role-based governance. | From **$2.00/credit** (Standard), **$3.00/credit** (Enterprise), **$4.00/credit** (Business Critical) + ~$23/TB/month storage | **Free Trial:** **30 days** or **$400** in usage credits (whichever comes first); no permanent free tier |
+| **[Hex](https://hex.tech)** | Modern collaborative data workspace combining chained SQL and Python cells, reactive DAG execution, AI assistance, and interactive published data apps. | From **$36/editor/month** (Professional) or **$75/editor/month** (Team) | **Community Plan (Forever):** Up to 3 project authors, 5 published apps, 3 shared collections/components, small compute, 7-day version history, ~100 AI actions/month |
+| **[Deepnote](https://deepnote.com)** | Cloud-native collaborative data notebook and analytics workspace offering real-time multiplayer editing, native SQL blocks, and instant dashboard publishing. | From **$39/editor/month** (billed annually) or **$49/editor/month** (monthly) on Team plan | **Free Plan (Forever):** Up to 3 editors (unlimited viewers), 5 projects, unlimited Basic machines (5 GB RAM, 2 vCPU), 7-day revision history, ~10 AI completions/month |
+| **[Dataiku](https://dataiku.com)** | Collaborative enterprise AI and analytics workspace connecting visual data preparation pipelines, Python/R/SQL coding notebooks, and governed deployment. | Estimated from **~$4,000/month** for paid enterprise packages (custom quote) | **Free Edition (Forever, Self-Hosted):** Up to 3 users for local/individual use; **Cloud Free Trial:** **14 days** managed cloud sandbox (excludes Govern & LLM Mesh) |
+| **[Domino Data Lab](https://domino.ai)** | Enterprise AI and data science workspace platform providing centralized compute orchestration, reproducible environments, and collaborative project hubs. | Enterprise custom quote (deployment- and seat-based via sales or AWS Marketplace) | **No self-serve free tier or public trial:** Short-term evaluation available only via guided PoC demos or partner sandboxes (e.g., NVIDIA LaunchPad labs) |
+| **[Notion](https://notion.so)** | All-in-one connected workspace for data documentation, wikis, relational databases, runbooks, and AI-assisted team knowledge management. | From **$10/member/month** (billed annually) or **$12/member/month** (monthly) on Plus plan | **Free Plan (Forever):** 5,000 cumulative blocks (solo) or 1,000 blocks (2+ members), 512 MB storage, 5 MB max file upload, 7-day page history, up to 10 guests |
+| **[Linear](https://linear.app)** | High-velocity issue tracking, roadmap planning, and sprint management workspace engineered for modern software and data engineering teams. | From **$10/user/month** (billed annually) or **$12/user/month** (monthly) on Basic plan | **Free Plan (Forever):** Up to **250 active issues**, 2 teams, unlimited members, 10 MB file upload limit |
+| **[Figma](https://figma.com)** | Real-time multiplayer design, prototyping, and visual whiteboarding (FigJam) workspace used for dashboard wireframing and system mapping. | From **$16/Full seat/month** (annual) or **$20/month** (monthly) on Professional; Collab seat from **$3/month** | **Starter Plan (Forever):** 3 collaborative files per team, 1 project folder, unlimited personal drafts, 30-day version history, 150 AI credits/day (500/month max), no Dev Mode |
 
 
 
